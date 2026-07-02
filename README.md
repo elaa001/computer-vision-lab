@@ -42,7 +42,7 @@ pip install opencv-python numpy
 
 An interactive OpenCV tool that detects coins in an image, separates touching/overlapping coins using watershed segmentation, classifies each coin by radius into a currency denomination, and totals the amount — all tunable live through an on-screen control panel. Supports Turkish Lira, US Dollar, and Euro coin sets.
 
-![Coin detection sample](coin-detection/samples/output.png)
+![Coin detection sample](coin-detection/cv-coins.png)
 
 **Files:** `coin-detection/detector.py` (main), `coin-detection/detector_v2.py` (alternate/updated version)
 
@@ -93,7 +93,7 @@ Use the **Select Image** trackbar to switch between loaded images, and the **Cur
 
 A classical computer vision pipeline that detects and counts red blood cells (**Alyuvar**) and white blood cells (**Akyuvar**) in a microscope image, combining contour analysis and Hough Circle detection, with overlap suppression to avoid double-counting.
 
-![Cell classification sample](cell-classification/samples/output.png)
+![Cell classification sample](cell-classification/cv-cells.png)
 
 **Files:** `cell-classification/detector.py`
 
@@ -134,7 +134,7 @@ Place your microscope image in this folder as `cells.png` (or update the filenam
 
 A real-time vehicle detection, tracking, and counting system for highway footage. Classifies vehicles as **cars** or **motorcycles** by contour size, tracks them frame-to-frame with a lightweight centroid tracker, and counts them as they cross a virtual line — with results logged to JSON.
 
-![Vehicle tracking sample](vehicle-tracking/samples/output.png)
+![Vehicle tracking sample](vehicle-tracking/cv-highway.png)
 
 **Files:** `vehicle-tracking/tracker.py`
 
